@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "language": "it",
   "regionKey": null,
-  "sourceRevision": "e5b2d5e129b0f15bc18003eaf5b0d60a01fa933465caeb0d42b2e85ad1c6ed35",
+  "sourceRevision": "cfdf352f5523d1adbcc48f670f02884b5f189f0dec39b50b015fee4dcf02751a",
   "landingPage": {
     "design": {
       "variant": "community-connections",
@@ -780,7 +780,7 @@
     "demoConversation": [],
     "roiCalculator": {
       "methodologyVersion": 2,
-      "enabled": true,
+      "enabled": false,
       "currency": "EUR",
       "heading": "Prezzi e ROI",
       "subheading": "Scegli un piano. Scopri la tua previsione.",
